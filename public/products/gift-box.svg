@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" fill="none">
+  <rect width="600" height="400" fill="#F8FAFC"/>
+  <ellipse cx="300" cy="316" rx="168" ry="26" fill="#E2E8F0"/>
+  <!-- Box Base -->
+  <rect x="165" y="168" width="270" height="142" rx="14" fill="#881337"/>
+  <rect x="165" y="168" width="270" height="24" fill="#6B0F2B"/>
+  <!-- Gold Decorative Pattern on Base -->
+  <rect x="282" y="168" width="36" height="142" fill="#F59E0B"/>
+  <rect x="288" y="168" width="24" height="142" fill="#FBBF24"/>
+  <!-- Box Lid -->
+  <rect x="150" y="128" width="300" height="52" rx="12" fill="#9F1239"/>
+  <rect x="150" y="164" width="300" height="16" rx="4" fill="#BE123C" opacity="0.5"/>
+  <!-- Gold Ribbon on Lid -->
+  <rect x="280" y="128" width="40" height="52" fill="#F59E0B"/>
+  <rect x="286" y="128" width="28" height="52" fill="#FCD34D"/>
+  <!-- Ribbon Bow -->
+  <path d="M300 128C272 90 222 92 232 122C240 142 282 132 300 128Z" fill="#F59E0B"/>
+  <path d="M300 128C328 90 378 92 368 122C360 142 318 132 300 128Z" fill="#FBBF24"/>
+  <circle cx="300" cy="126" r="14" fill="#D97706"/>
+  <circle cx="300" cy="126" r="8" fill="#FDE68A"/>
+</svg>
